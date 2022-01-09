@@ -9,5 +9,3 @@
 |3|Apoorva patil|01fe21bee103 |1622|
 |4|Shriya saran|01fe21bee104|1623|
 
-
-![](git remote add origin https://github.com/Darshan141/Darshan141.git git branch -M main git push -u origin main)
